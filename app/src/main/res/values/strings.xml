@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Checkers</string>
+    <string name="title">Checkers</string>
+    <string name="status_your_turn">Your turn</string>
+    <string name="status_thinking">Computer is thinking…</string>
+    <string name="status_win">You win! 🎉</string>
+    <string name="status_lose">Computer wins</string>
+    <string name="status_draw">Draw</string>
+    <string name="score">You: %1$d · Computer: %2$d</string>
+    <string name="btn_new">New game</string>
+    <string name="btn_level">Level: %1$s</string>
+    <string name="level_easy">Easy</string>
+    <string name="level_normal">Normal</string>
+    <string name="level_hard">Hard</string>
+    <string name="btn_language">Українська</string>
+</resources>
