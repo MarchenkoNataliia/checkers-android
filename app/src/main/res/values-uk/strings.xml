@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Шашки</string>
+    <string name="title">Шашки</string>
+    <string name="status_your_turn">Ваш хід</string>
+    <string name="status_thinking">Комп\'ютер думає…</string>
+    <string name="status_win">Ви перемогли! 🎉</string>
+    <string name="status_lose">Переміг комп\'ютер</string>
+    <string name="status_draw">Нічия</string>
+    <string name="score">Ви: %1$d · Комп\'ютер: %2$d</string>
+    <string name="btn_new">Нова гра</string>
+    <string name="btn_level">Рівень: %1$s</string>
+    <string name="level_easy">Легкий</string>
+    <string name="level_normal">Середній</string>
+    <string name="level_hard">Складний</string>
+    <string name="btn_language">English</string>
+</resources>
